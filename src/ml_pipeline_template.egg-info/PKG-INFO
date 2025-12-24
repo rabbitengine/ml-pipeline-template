@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: ml-pipeline-template
+Version: 1.0.0
+Summary: A minimal ML pipeline template using Polars and scikit-learn
+Requires-Python: >=3.9
+Requires-Dist: polars>=1.34.0
+Requires-Dist: pydantic>=2.12.3
+Requires-Dist: pydantic-settings>=2.0.0
+Requires-Dist: scikit-learn>=1.5.0
